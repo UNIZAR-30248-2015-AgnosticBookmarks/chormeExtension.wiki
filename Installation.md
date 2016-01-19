@@ -13,3 +13,5 @@
 Alternatively, you can drag and drop the directory where your extension files live onto chrome://extensions in your browser to load it.
 
 (Note) Sometimes after launch the Chorme Extension the first time, it appears logged as user "Undefined". Just log out and log in with your account. We are working to fix it.
+
+(Note2) Installation guide copied from [getting started chrome guide](https://developer.chrome.com/extensions/getstarted)
