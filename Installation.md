@@ -1,4 +1,4 @@
-## How to install Agnostic-Bookmarks Chorme extension
+## How to install Agnostic-Bookmarks Chrome extension
 
 *  Download the extension directory from [master](https://github.com/UNIZAR-30248-2015-AgnosticBookmarks/chormeExtension/tree/master/extension)
 
@@ -12,6 +12,6 @@
 
 Alternatively, you can drag and drop the directory where your extension files live onto chrome://extensions in your browser to load it.
 
-(Note) Sometimes after launch the Chorme Extension the first time, it appears logged as user "Undefined". Just log out and log in with your account. We are working to fix it.
+(Note) Sometimes after launch the Chrome Extension the first time, it appears logged as user "Undefined". Just log out and log in with your account. We are working to fix it.
 
 (Note2) Installation guide copied from [getting started chrome guide](https://developer.chrome.com/extensions/getstarted)
